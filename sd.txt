@@ -1,0 +1,2 @@
+/ajedrez/libro.bin 68c753c9f1f26d53d48e9940ba64ba76 4319748
+/preguntas.txt 9e55dff4db2383009e52a578a9284c89 40434

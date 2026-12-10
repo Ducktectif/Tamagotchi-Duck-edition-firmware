@@ -1,0 +1,513 @@
+# Banco de preguntas del pato (juego Preguntas, DISEÑO 15.7 a 15.9).
+# Se copia a la raíz de la tarjeta SD como /preguntas.txt. Se pueden añadir líneas sin tocar el programa.
+#
+# Formato: una pregunta por línea, seis campos separados por "|":
+#   categoría|bando|pregunta|respuesta buena|mala 1|mala 2
+#
+# - Las líneas que empiezan por "#" y las vacías no cuentan.
+# - Ninguno de los campos puede llevar "|". Línea de 400 caracteres como mucho.
+# - El orden de las respuestas da igual: el juego las baraja. La buena va siempre la primera.
+# - Pregunta de hasta unos 100 caracteres y respuestas de hasta unos 30, para que quepan.
+# - Letras: las tildes, la ñ, la ü, ¿ y ¡ salen bien. La å, la ä y la ö se ven como a y o.
+#
+# Categorías:
+#   nin Nintendo           hxh Hunter x Hunter    ber Berserk            snk Ataque a los titanes
+#   hk  Hollow Knight      tel Telecos y ciencia  esp España             zgz Zaragoza y Aragón
+#   sue Suecia y vikingos  his Historia
+#   Solo salen llevando su conjunto:
+#   cor Corea del Norte (Mariscal)   chi China (Camarada)   pre Hamburguesas, muros y récords (Presidente)
+#   isr Israel (Shalom)
+#
+# Bando: "-" en las preguntas normales. En las de bando, el conjunto que las hace salir:
+#   fontanero villano princesa presidente mariscal camarada shalom vikingo baturro
+#   En esas, la "buena" es la que le daría la razón al personaje, aunque no sea verdad.
+#   Solo salen llevando ese conjunto.
+#
+# Con un conjunto o skin puesto, el 30 % de las preguntas sale de su categoría.
+# Dificultad alta a propósito. Sin preguntas sobre guerras ni conflictos actuales.
+
+# ---------- Nintendo ----------
+nin|-|¿Cómo se llamaba Mario en el Donkey Kong de 1981?|Jumpman|Mr. Video|Carpenter
+nin|-|¿Qué estudios hicieron EarthBound para Nintendo?|Ape y HAL Laboratory|Rare y Retro|Intelligent Systems
+nin|-|¿Quién creó la saga Mother (EarthBound)?|Shigesato Itoi|Satoru Iwata|Masahiro Sakurai
+nin|-|¿Cómo se llama el protagonista del primer Mother?|Ninten|Ness|Lucas
+nin|-|¿Cuántas estrellas hay en total en Super Mario 64?|120|100|150
+nin|-|¿Quién lleva la máscara en Majora's Mask?|Skull Kid|Tingle|Kafei
+nin|-|¿Cuántos días dura el ciclo de Majora's Mask?|3|7|5
+nin|-|¿Cómo se llama la ciudad central de Majora's Mask?|Ciudad Reloj|Kakariko|Ciudad Castillo
+nin|-|¿En qué planeta transcurre el primer Metroid?|Zebes|SR388|Tallon IV
+nin|-|¿De qué planeta son originarios los Metroid?|SR388|Zebes|Aether
+nin|-|¿Qué estudio británico creó Star Fox con el chip Super FX?|Argonaut Software|Rare|Factor 5
+nin|-|¿Qué número tiene Mew en la Pokédex nacional?|151|150|152
+nin|-|¿En qué costa aparece MissingNo. con el truco del viejo?|Isla Canela|Isla Espuma|Ciudad Carmín
+nin|-|¿Cuál fue la primera consola de sobremesa de Nintendo?|Color TV-Game|Game & Watch|NES
+nin|-|¿Qué fabricaba Nintendo cuando se fundó en 1889?|Naipes hanafuda|Juguetes de madera|Relojes
+nin|-|¿Quién fundó Nintendo?|Fusajiro Yamauchi|Hiroshi Yamauchi|Gunpei Yokoi
+nin|-|¿Quién diseñó la Game Boy y el Virtual Boy?|Gunpei Yokoi|Shigeru Miyamoto|Genyo Takeda
+nin|-|¿De qué colores era la pantalla del Virtual Boy?|Rojo y negro|Verde y negro|Blanco y negro
+nin|-|¿Cuántos Koopalings hay?|7|8|5
+nin|-|¿Cuál de estos NO es un Koopaling?|Bowser Jr.|Iggy|Wendy
+nin|-|¿En qué juego aparece Yoshi por primera vez?|Super Mario World|Super Mario Bros. 3|Yoshi's Island
+nin|-|¿De qué reino es princesa Daisy?|Sarasaland|Reino Champiñón|Reino Hylia
+nin|-|¿En qué juego debuta Daisy?|Super Mario Land|Mario Tennis|Mario Golf
+nin|-|¿En qué juego debuta Wario?|Super Mario Land 2|Wario Land|Mario Kart 64
+nin|-|¿Qué estudio creó a Kirby?|HAL Laboratory|Game Freak|Rare
+nin|-|¿Qué estudio británico hizo Donkey Kong Country?|Rare|Retro Studios|Argonaut Software
+nin|-|¿Quién es el Donkey Kong original, ya abuelo, en DK Country?|Cranky Kong|Funky Kong|Swanky Kong
+nin|-|¿Cómo se llama el profesor de Pokémon Oro y Plata?|Elm|Oak|Abedul
+nin|-|¿Qué legendario espera en la Torre Hojalata?|Ho-Oh|Lugia|Suicune
+nin|-|¿Qué tipos se añadieron en Pokémon Oro y Plata?|Acero y Siniestro|Hada y Acero|Dragón y Fantasma
+nin|-|¿Qué tipo se añadió en Pokémon X e Y?|Hada|Acero|Siniestro
+nin|-|¿Qué juego de Zelda salió para CD-i sin Nintendo?|Wand of Gamelon|Minish Cap|Four Swords
+nin|-|¿Qué espada de Ocarina of Time es de dos manos y más fuerte que la Maestra?|Biggoron|Kokiri|Espada de Gilded
+nin|-|¿Qué juego de Nintendo 64 usaba el Transfer Pak?|Pokémon Stadium|Banjo-Kazooie|Mario Party
+nin|-|¿Qué accesorio de Nintendo 64 añadía 4 MB de RAM?|Expansion Pak|Rumble Pak|Controller Pak
+nin|-|¿Qué Zelda de Nintendo 64 exigía el Expansion Pak?|Majora's Mask|Ocarina of Time|Ninguno
+nin|-|¿Qué nombre en clave tuvo la Wii?|Revolution|Dolphin|Project Reality
+nin|-|¿Qué nombre en clave tuvo la GameCube?|Dolphin|Revolution|NX
+nin|-|¿Qué nombre en clave tuvo la Nintendo 64?|Project Reality|Dolphin|Ultra Famicom
+nin|-|¿Cuántos personajes jugables tenía el primer Super Smash Bros.?|12|8|16
+nin|-|¿Quién NO estaba en el primer Super Smash Bros.?|Bowser|Ness|Jigglypuff
+nin|-|¿Qué personajes de Fire Emblem llegaron a Smash Melee?|Marth y Roy|Ike y Lucina|Marth e Ike
+nin|-|¿Quién ayuda a Luigi en Luigi's Mansion?|Profesor Fesor|Profesor Kawashima|Doctor Light
+nin|-|¿De qué planeta es el capitán Olimar?|Hocotate|Koppai|Zebes
+nin|-|¿Cómo se llama la hermana de Cappy en Super Mario Odyssey?|Tiara|Peachette|Pauline
+nin|-|¿Qué animal son los Inklings de Splatoon?|Calamares|Pulpos|Sepias
+nin|-|¿Quién es la alcaldesa de Nueva Donk en Super Mario Odyssey?|Pauline|Daisy|Rosalina
+nin|-|¿Qué juego de NES traía la pistola Zapper en el pack?|Duck Hunt|Hogan's Alley|Wild Gunman
+nin|-|¿Cómo se llama el villano principal de Kid Icarus?|Medusa|Hades|Pandora
+nin|-|¿Qué compañía desarrolló Metroid Prime?|Retro Studios|Next Level Games|Monolith Soft
+nin|-|¿Cuántas piezas de Trifuerza hay en el primer The Legend of Zelda?|8|3|7
+nin|-|¿Qué periférico de SNES permitía descargar juegos por satélite en Japón?|Satellaview|64DD|Sufami Turbo
+nin|-|¿Qué periférico de Nintendo 64 usaba discos magnéticos?|64DD|Satellaview|Disk System
+nin|-|¿Qué presidente de Nintendo dijo "En mi cabeza soy un jugador"?|Satoru Iwata|Hiroshi Yamauchi|Reggie Fils-Aimé
+nin|fontanero|¿Quién salva siempre a la princesa?|El fontanero|Link|Se salva ella sola
+nin|fontanero|¿El trabajo más importante del mundo?|Fontanero|Ingeniero|Presidente
+nin|fontanero|¿Lo mejor que te puede pasar en la vida?|Comerte una seta|Aprobar|Que te toque la lotería
+nin|fontanero|¿Cuál de los dos hermanos es el bueno?|El de rojo|El de verde|Los dos igual
+nin|villano|¿El mejor personaje de la historia de Nintendo?|El villano morado|Mario|Link
+nin|villano|¿Quién merece su propio juego de una vez?|El villano morado|Toad|Nadie más
+nin|villano|¿El mejor color del mundo?|Morado|Rojo|Verde
+nin|villano|¿Quién gana siempre al tenis?|El villano morado|Mario|Peach
+nin|princesa|¿Quién manda de verdad en el reino?|La princesa|El rey|Bowser
+nin|princesa|¿El mejor plan de un sábado?|Que me rescaten|Ir al cine|Limpiar el castillo
+nin|princesa|¿Lo más importante de un castillo?|La tarta|Las murallas|Los guardias
+nin|princesa|¿De qué color tiene que ser todo?|Rosa|Azul|Verde
+
+# ---------- Hunter x Hunter ----------
+hxh|-|¿Qué número de aspirante lleva Gon en el examen de cazador?|405|99|44
+hxh|-|¿Qué número de aspirante lleva Hisoka?|44|99|301
+hxh|-|¿Qué número de aspirante lleva Killua?|99|405|404
+hxh|-|¿Qué número de aspirante lleva Illumi, disfrazado de Gittarackur?|301|44|253
+hxh|-|¿Qué número de examen de cazador hacen Gon y sus amigos?|287|288|300
+hxh|-|¿De qué tipo de Nen es Gon?|Intensificación|Emisión|Transformación
+hxh|-|¿De qué tipo de Nen es Killua?|Transformación|Emisión|Manipulación
+hxh|-|¿De qué tipo de Nen es Hisoka?|Transformación|Conjuración|Especialización
+hxh|-|¿Qué técnica de Hisoka tiene las propiedades de la goma y del chicle?|Bungee Gum|Godspeed|Jajanken
+hxh|-|¿Cómo se llama el padre de Killua?|Silva|Zeno|Illumi
+hxh|-|¿Qué hermano de Killua ataca con agujas?|Illumi|Milluki|Kalluto
+hxh|-|¿Cómo se llama el clan de Kurapika?|Kurta|Zoldyck|Freecss
+hxh|-|¿Cuántas cartas de ranura numerada hay en Greed Island?|100|99|151
+hxh|-|¿Cómo se llama el rey de las hormigas quimera?|Meruem|Neferpitou|Shaiapouf
+hxh|-|¿A qué juego de mesa juegan Meruem y Komugi?|Gungi|Go|Shogi
+hxh|-|¿Quién entrena a Gon y Killua en Greed Island?|Biscuit Krueger|Palm Siberia|Machi
+hxh|-|¿Cómo se llama la técnica final de Isaac Netero?|Bodhisattva de cien formas|Puño del dragón|Mil manos de Buda
+hxh|-|¿Cuántos miembros tiene la Brigada Fantasma?|13|12|10
+hxh|-|¿Cómo se llama el jefe de la Brigada Fantasma?|Chrollo Lucilfer|Feitan|Uvogin
+hxh|-|¿Qué cadena de Kurapika se clava en el corazón?|Cadena del juicio|Cadena sagrada|Cadena zahorí
+hxh|-|¿De qué color se ponen los ojos del clan Kurta?|Escarlata|Azul|Dorado
+hxh|-|¿Cómo se llama la isla de Gon?|Isla Ballena|Isla Codicia|Isla Zaban
+hxh|-|¿Cómo se llama la tía que crió a Gon?|Mito|Abe|Palm
+hxh|-|¿Cómo se llama el ser que vive dentro de Alluka?|Nanika|Kite|Pitou
+hxh|-|¿Qué cazador, maestro de Gon, renace como hormiga quimera?|Kite|Knuckle|Morel
+hxh|-|¿Qué técnica oculta del todo el aura?|Zetsu|Ten|Ren
+hxh|-|¿Qué técnica extiende el aura para notar lo que hay alrededor?|En|Gyo|Ken
+hxh|-|¿Quiénes examinan la fase de cocina del examen?|Menchi y Buhara|Satotz y Lippo|Netero y Beans
+hxh|-|¿Qué quiere ser Leorio?|Médico|Abogado|Cazador de tesoros
+hxh|-|¿Quién es la guardia real de Meruem con orejas de gato?|Neferpitou|Shaiapouf|Menthuthuyoupi
+hxh|-|¿Cómo se llama el padre de Gon?|Ging Freecss|Silva Zoldyck|Kite
+hxh|-|¿En qué ciudad se celebra la subasta del arco de la Brigada Fantasma?|Yorknew|Dentora|Heaven's Arena
+
+# ---------- Berserk ----------
+ber|-|¿Cómo se llama la espada enorme de Guts?|Matadragones|Colmillo negro|Rompehierro
+ber|-|¿Cómo se llama el objeto con cara que invoca a la Mano de Dios?|Behelit|Grimorio|Amuleto
+ber|-|¿Cuántos miembros tiene la Mano de Dios?|5|4|7
+ber|-|¿Qué nombre toma Griffith en la Mano de Dios?|Femto|Void|Ubik
+ber|-|¿Qué miembro de la Mano de Dios lleva el cerebro al aire?|Void|Slan|Conrad
+ber|-|¿Quién es el único miembro femenino de la Mano de Dios?|Slan|Femto|Ubik
+ber|-|¿Cómo se llama el elfo que acompaña a Guts?|Puck|Ivalera|Isidro
+ber|-|¿Cómo se llama la marca de Guts y Casca?|Marca del sacrificio|Marca del halcón|Sello negro
+ber|-|¿Qué hace la marca de Guts cuando hay demonios cerca?|Sangra|Brilla|Arde
+ber|-|¿Quién creó Berserk?|Kentaro Miura|Hirohiko Araki|Takehiko Inoue
+ber|-|¿En qué año empezó a publicarse Berserk por entregas?|1989|1995|1979
+ber|-|¿Cómo se llama la noche en la que sacrifican a la Banda del Halcón?|El Eclipse|La Purga|La Cruzada
+ber|-|¿Qué herrero forjó la Matadragones?|Godot|Rickert|Zodd
+ber|-|¿Cómo se llama la armadura que hace que Guts no sienta dolor?|Armadura del Berserker|Armadura del Halcón|Armadura sacra
+ber|-|¿Qué apóstol inmortal tiene forma de bestia con cuernos y alas?|Nosferatu Zodd|Grunbeld|Wyald
+ber|-|¿Cómo se llama la niña bruja aprendiz de Flora?|Schierke|Farnese|Casca
+ber|-|¿Cómo se llama el chaval ladrón que sigue a Guts?|Isidro|Serpico|Rickert
+ber|-|¿Qué caballero acompaña siempre a Farnese?|Serpico|Azan|Roderick
+ber|-|¿Qué caballero calvo es famoso por defender un puente?|Azan|Serpico|Corkus
+ber|-|¿Qué reino contrata a la Banda del Halcón?|Midland|Tudor|Kushan
+ber|-|¿Contra qué reino lucha Midland en la guerra de los Cien Años?|Tudor|Kushan|Vandimion
+ber|-|¿Cómo se llama la princesa de Midland?|Charlotte|Casca|Farnese
+ber|-|¿Qué emperador invade Midland en el arco del Halcón Milenario?|Ganishka|Gambino|Wyald
+ber|-|¿Qué ojo pierde Guts en el Eclipse?|El derecho|El izquierdo|Ninguno
+ber|-|¿Cómo se llama el mercenario que crió a Guts?|Gambino|Godot|Judeau
+ber|-|¿Quién lanza cuchillos en la Banda del Halcón?|Judeau|Pippin|Corkus
+ber|-|¿Qué estudio hizo las películas de Berserk de 2012?|Studio 4°C|Madhouse|GEMBA
+ber|-|¿Quién compuso la música del anime de Berserk de 1997?|Susumu Hirasawa|Yoko Kanno|Hiroyuki Sawano
+ber|-|¿Qué lleva Guts en el brazo izquierdo?|Un brazo con cañón|Un escudo|Una lanza
+ber|-|¿Qué miembro de la Banda del Halcón se vuelve herrero aprendiz?|Rickert|Pippin|Corkus
+
+# ---------- Ataque a los titanes ----------
+snk|-|¿Quién es el Titán Acorazado?|Reiner|Bertholdt|Annie
+snk|-|¿Quién es el Titán Colosal al principio de la serie?|Bertholdt|Reiner|Armin
+snk|-|¿Quién es el Titán Hembra?|Annie|Ymir|Pieck
+snk|-|¿Qué titán tiene Ymir, la de la promoción 104?|Mandíbula|Carguero|Bestia
+snk|-|¿Quién es el Titán Bestia?|Zeke|Porco|Pieck
+snk|-|¿Qué titán tiene Pieck?|Carguero|Mandíbula|Martillo de Guerra
+snk|-|¿Qué familia guarda el Titán Martillo de Guerra?|Tybur|Reiss|Ackerman
+snk|-|¿Cuántos años de vida da la maldición de Ymir?|13|10|15
+snk|-|¿En qué distrito vive Eren al empezar?|Shiganshina|Trost|Stohess
+snk|-|¿Quién mandaba el Cuerpo de Exploración antes que Erwin?|Keith Shadis|Dot Pixis|Darius Zackly
+snk|-|¿En qué puesto se gradúa Mikasa en la promoción 104?|Primera|Segunda|Quinta
+snk|-|¿En qué puesto se gradúa Eren en la promoción 104?|Quinto|Primero|Décimo
+snk|-|¿En qué puesto se gradúa Reiner en la promoción 104?|Segundo|Tercero|Primero
+snk|-|¿Qué se come Sasha delante del instructor el primer día?|Una patata|Un pan|Un trozo de carne
+snk|-|¿Qué apellido comparten Levi y Mikasa?|Ackerman|Jaeger|Reiss
+snk|-|¿Qué parentesco tiene Kenny con Levi?|Tío|Padre|Abuelo
+snk|-|¿Qué nombre falso usa Historia en la promoción 104?|Krista Lenz|Petra Ral|Frieda Reiss
+snk|-|¿Cómo se llama la isla de los eldianos?|Paradis|Marley|Hizuru
+snk|-|¿Con qué país tiene lazos el clan de Mikasa?|Hizuru|Marley|Liberio
+snk|-|¿Cómo se llaman los dos titanes de laboratorio de Hange?|Sonny y Bean|Tom y Jerry|Ilse y Petra
+snk|-|¿Qué dejó escrito Ilse Langnar antes de morir?|Un cuaderno|Un mapa|Una canción
+snk|-|¿Quién es el autor de Ataque a los titanes?|Hajime Isayama|Eiichiro Oda|Tatsuki Fujimoto
+snk|-|¿Qué emblema lleva el Cuerpo de Exploración?|Las alas de la libertad|Un unicornio|Dos rosas
+snk|-|¿Qué emblema lleva la Policía Militar?|Un unicornio|Dos rosas|Las alas de la libertad
+snk|-|¿Qué emblema lleva la Guarnición?|Dos rosas|Un unicornio|Un escudo
+snk|-|¿Quién era el titán sonriente que se comió a la madre de Eren?|Dina Fritz|Frieda Reiss|Carla Jaeger
+snk|-|¿Qué estudio animó la última temporada?|MAPPA|Wit Studio|Madhouse
+snk|-|¿Qué estudio animó las tres primeras temporadas?|Wit Studio|MAPPA|Production I.G
+snk|-|¿Cómo se llama la muralla más exterior?|María|Rose|Sina
+snk|-|¿Cómo se llama la muralla más interior?|Sina|Rose|María
+snk|-|¿Qué titán heredó Armin?|Colosal|Mandíbula|Ataque
+snk|-|¿Quién mató a Marco según confiesan más tarde?|Reiner, Bertholdt y Annie|Eren|Un titán normal
+snk|-|¿Cómo se llama el padre de Eren?|Grisha|Zeke|Keith
+snk|-|¿Qué titán tenía Grisha antes de dárselo a Eren?|Ataque y Fundador|Solo Fundador|Bestia
+
+# ---------- Hollow Knight ----------
+hk|-|¿Cómo se llama el reino caído de Hollow Knight?|Hallownest|Pharloom|Bocasucia
+hk|-|¿Cómo se llama el reino de Hollow Knight: Silksong?|Pharloom|Hallownest|Nido Profundo
+hk|-|¿De qué país es Team Cherry?|Australia|Canadá|Suecia
+hk|-|¿Cómo se llama el pueblo de la entrada a Hallownest?|Bocasucia|Ciudad de Lágrimas|Cruces Olvidados
+hk|-|¿Quién dibuja los mapas tarareando?|Cornifer|Quirrel|Sly
+hk|-|¿Quién vende los mapas en Bocasucia?|Iselda|Cornifer|Salubra
+hk|-|¿Quién fue el maestro de los tres maestros del aguijón?|Sly|Oro|Godseeker
+hk|-|¿Cómo se llaman los tres maestros del aguijón hermanos?|Oro, Mato y Sheo|Ogrim, Ze'mer y Hegemol|Lurien, Herrah y Monomon
+hk|-|¿Cómo se llaman los tres Soñadores?|Monomon, Lurien y Herrah|Oro, Mato y Sheo|Hornet, Quirrel y Zote
+hk|-|¿Qué Soñadora es la Maestra?|Monomon|Herrah|Lurien
+hk|-|¿Qué Soñador es el Vigilante?|Lurien|Monomon|Herrah
+hk|-|¿Qué Soñadora es la Bestia?|Herrah|Monomon|Hornet
+hk|-|¿Cuántas mejoras tiene el aguijón?|4|3|5
+hk|-|¿Cómo se llama el ser de luz que causa la Infección?|La Radiancia|La Reina Blanca|Grimm
+hk|-|¿Quién es la madre de Hornet?|Herrah|La Dama Blanca|Monomon
+hk|-|¿Qué se enciende para traer a la Compañía Grimm?|El farol de pesadilla|Una vela de alma|El Gran Faro
+hk|-|¿Quién se hace llamar "el Poderoso" sin serlo?|Zote|Quirrel|Tiso
+hk|-|¿Cuántos preceptos tiene Zote?|57|33|100
+hk|-|¿Dónde se ve a Quirrel por última vez?|En el Lago Azul|En Bocasucia|En el Archivo
+hk|-|¿Cómo se llama la zona de las arañas?|Nido Profundo|Senda Verde|Borde del Reino
+hk|-|¿En qué zona está el pueblo de las mantis?|Páramos Fúngicos|Cuenca Antigua|Senda Verde
+hk|-|¿Cuántas Señoras Mantis luchan contra ti?|3|2|4
+hk|-|¿Qué amuleto enseña dónde estás en el mapa?|Brújula caprichosa|Piedra de alma|Corazón frágil
+hk|-|¿Qué amuleto sube el daño del aguijón y se rompe al morir?|Fuerza frágil|Corazón frágil|Codicia frágil
+hk|-|¿Cuántas muescas de amuleto puedes tener como máximo?|11|10|12
+hk|-|¿Cómo se llama el dinero de Hallownest?|Geo|Rosarios|Esencia
+hk|-|¿Qué recoge Hornet como dinero en Silksong?|Rosarios|Geo|Seda
+hk|-|¿Quién compuso la música de Hollow Knight?|Christopher Larkin|Toby Fox|Darren Korb
+hk|-|¿Qué recipiente se eligió para encerrar la Infección?|El Caballero Hueco|El Caballero|Hornet
+hk|-|¿Cuántos panteones hay en Godmaster?|5|4|3
+hk|-|¿Cómo se llama el último panteón de Godmaster?|Panteón de Hallownest|Panteón del Maestro|Panteón del Sabio
+hk|-|¿Contra quién luchas al final de Godmaster?|La Radiancia Absoluta|El Rey Pesadilla|El Señor de las Sombras
+hk|-|¿Quién vende amuletos cantando en los Cruces Olvidados?|Salubra|Iselda|Bretta
+hk|-|¿Quién te da premios por recoger esencia?|La Vidente|Confesor Jiji|Elderbug
+hk|-|¿Quién es el padre del Caballero?|El Rey Pálido|Grimm|Zote
+hk|-|¿Cómo se llama la DLC de los Grimm?|La Compañía Grimm|Dioses y Gloria|Corazón Oculto
+
+# ---------- Telecos y ciencia ----------
+tel|-|¿Qué modulación usa el GSM?|GMSK|QPSK|OFDM
+tel|-|¿Qué acceso múltiple usa el 4G en el enlace de bajada?|OFDMA|WCDMA|TDMA
+tel|-|¿Qué acceso múltiple usa el 4G en el enlace de subida?|SC-FDMA|OFDMA|CDMA
+tel|-|¿Qué acceso múltiple usaba el 3G UMTS?|WCDMA|OFDMA|FDMA
+tel|-|¿Qué código de canal usa el 5G NR para los datos?|LDPC|Turbo|Reed-Solomon
+tel|-|¿Qué código de canal usa el 5G NR para el control?|Polar|LDPC|Hamming
+tel|-|¿Quién propuso los códigos polares?|Erdal Arikan|Robert Gallager|Claude Berrou
+tel|-|¿Quién inventó los códigos LDPC en 1960?|Robert Gallager|Erdal Arikan|Richard Hamming
+tel|-|¿Cuál es la distancia mínima del código Hamming(7,4)?|3|2|4
+tel|-|¿Cuántos errores corrige el código Hamming(7,4)?|1|2|3
+tel|-|¿Qué estándar IEEE es el WiFi 6?|802.11ax|802.11ac|802.11be
+tel|-|¿Qué estándar IEEE es el WiFi 7?|802.11be|802.11ax|802.11ad
+tel|-|¿Qué impedancia suele tener el coaxial de radio?|50 ohm|75 ohm|300 ohm
+tel|-|¿Qué impedancia tiene el coaxial de la antena de la tele?|75 ohm|50 ohm|600 ohm
+tel|-|Densidad de ruido térmico a 290 K|-174 dBm/Hz|-114 dBm/Hz|-204 dBm/Hz
+tel|-|Ruido térmico a 290 K en un ancho de banda de 1 MHz|-114 dBm|-104 dBm|-174 dBm
+tel|-|¿Qué constante es la k de kTB?|Boltzmann|Planck|Coulomb
+tel|-|Ganancia de un dipolo de media onda|2,15 dBi|0 dBi|3 dBi
+tel|-|Largo de un dipolo de media onda a 300 MHz|50 cm|1 m|25 cm
+tel|-|¿Qué transformada hace el modulador OFDM?|IFFT|DCT|Hilbert
+tel|-|¿Para qué sirve el prefijo cíclico del OFDM?|Evitar la interferencia entre símbolos|Cifrar la señal|Corregir errores
+tel|-|¿Qué capa del modelo OSI es la de transporte?|4|3|5
+tel|-|¿Qué capa del modelo OSI es la de sesión?|5|6|4
+tel|-|¿Cuántos bits tiene una dirección IPv6?|128|64|96
+tel|-|¿Qué puerto usa DNS por defecto?|53|25|67
+tel|-|¿Qué puerto usa SSH por defecto?|22|23|21
+tel|-|¿Qué protocolo pasa de IP a MAC en IPv4?|ARP|DHCP|ICMP
+tel|-|¿Qué protocolo hace eso mismo en IPv6?|NDP|ARP|RARP
+tel|-|¿Cuántos bytes tiene la cabecera mínima de IPv4?|20|40|8
+tel|-|¿Cuántos bytes tiene la cabecera de UDP?|8|20|12
+tel|-|¿Cuántos bytes tiene la cabecera de IPv6?|40|20|60
+tel|-|¿Qué tamaño de bloque tiene AES?|128 bits|256 bits|64 bits
+tel|-|¿En qué problema se basa la seguridad de RSA?|Factorizar enteros|Logaritmo discreto|Mochila
+tel|-|¿Qué frecuencia tiene la portadora L1 del GPS?|1575,42 MHz|1227,6 MHz|2,4 GHz
+tel|-|¿A qué altura está la órbita geoestacionaria?|35.786 km|20.200 km|42.164 km
+tel|-|¿A qué altura orbitan los satélites GPS?|Unos 20.200 km|Unos 35.786 km|Unos 1.200 km
+tel|-|¿Cuál es la tasa binaria bruta del GSM?|270,833 kbit/s|9,6 kbit/s|1 Mbit/s
+tel|-|¿Cuántas ranuras de tiempo tiene una trama GSM?|8|16|4
+tel|-|¿Cuánto dura una trama de radio en LTE?|10 ms|1 ms|20 ms
+tel|-|¿Qué separación hay entre subportadoras en LTE?|15 kHz|30 kHz|200 kHz
+tel|-|¿Cuántas subportadoras tiene un bloque de recursos en LTE?|12|14|7
+tel|-|¿Qué parámetro S mide la reflexión en la entrada?|S11|S21|S12
+tel|-|¿Cuánto vale la ROE con adaptación perfecta?|1|0|Infinito
+tel|-|¿En qué año recibió Marconi el Nobel de Física?|1909|1901|1921
+tel|-|¿Quién escribió las ecuaciones de Maxwell en su forma vectorial actual?|Oliver Heaviside|James Clerk Maxwell|Carl Friedrich Gauss
+tel|-|¿Qué figura de ruido tiene un amplificador ideal?|0 dB|1 dB|3 dB
+tel|-|Según la fórmula de Friis del ruido, ¿qué etapa pesa más?|La primera|La última|Todas igual
+tel|-|¿Cuánto vale la impedancia del vacío, más o menos?|377 ohm|50 ohm|120 ohm
+tel|-|¿Qué ley relaciona la tensión de ruido con la resistencia?|Johnson-Nyquist|Ohm|Kirchhoff
+tel|-|¿Qué filtro tiene la respuesta más plana en la banda de paso?|Butterworth|Chebyshev|Elíptico
+tel|-|¿Qué filtro tiene la caída más brusca a igual orden?|Elíptico|Butterworth|Bessel
+tel|-|¿Qué filtro conserva mejor la forma de los pulsos?|Bessel|Chebyshev|Elíptico
+
+# ---------- España ----------
+esp|-|¿Cuál es el pico más alto de la Península?|Mulhacén|Aneto|Veleta
+esp|-|¿Cuál es la provincia más grande de España?|Badajoz|Cáceres|Ciudad Real
+esp|-|¿Cuál es la provincia más pequeña de España?|Guipúzcoa|Vizcaya|Álava
+esp|-|¿En qué año se firmó el Tratado de Tordesillas?|1494|1492|1512
+esp|-|¿Qué rey tenía el apodo de "el Hechizado"?|Carlos II|Felipe IV|Enrique IV
+esp|-|¿Qué rey tenía el apodo de "el Deseado"?|Fernando VII|Alfonso XII|Felipe V
+esp|-|¿Quién fue el primer rey Borbón de España?|Felipe V|Carlos III|Fernando VI
+esp|-|¿En qué año se conquistó Toledo?|1085|1212|1236
+esp|-|¿En qué isla está el Roque Nublo?|Gran Canaria|Tenerife|La Palma
+esp|-|¿Qué lengua es cooficial en el Valle de Arán?|Aranés|Aragonés|Bable
+esp|-|¿Quién pintó "La vicaría"?|Mariano Fortuny|Francisco de Goya|Joaquín Sorolla
+esp|-|¿Quién escribió "La Regenta"?|Clarín|Benito Pérez Galdós|Emilia Pardo Bazán
+esp|-|¿Quién escribió "Tiempo de silencio"?|Luis Martín-Santos|Miguel Delibes|Camilo José Cela
+esp|-|¿Qué escritor español ganó el Nobel en 1989?|Camilo José Cela|Vicente Aleixandre|Juan Ramón Jiménez
+esp|-|¿Qué escritor español ganó el Nobel en 1956?|Juan Ramón Jiménez|Jacinto Benavente|Vicente Aleixandre
+esp|-|¿Cuál es el mayor lago glaciar de España?|Sanabria|Banyoles|Enol
+esp|-|¿Qué ciudad fue la capital de la corte entre 1601 y 1606?|Valladolid|Toledo|Burgos
+esp|-|¿Qué canal separa Mallorca de Menorca?|Canal de Menorca|Canal de Ibiza|Estrecho de Bonifacio
+esp|-|¿Cuál es el río más caudaloso de España?|Ebro|Tajo|Guadiana
+esp|-|¿Cuántas provincias tiene España?|50|52|48
+esp|-|¿Quién compuso "Asturias (Leyenda)"?|Isaac Albéniz|Manuel de Falla|Enrique Granados
+esp|-|¿Quién hizo el Peine del Viento de San Sebastián?|Eduardo Chillida|Jorge Oteiza|Pablo Gargallo
+esp|-|¿Qué arquitecto hizo el Museo Guggenheim de Bilbao?|Frank Gehry|Santiago Calatrava|Rafael Moneo
+esp|-|¿Qué río pasa por Salamanca?|Tormes|Duero|Pisuerga
+esp|-|¿Qué río pasa por Valladolid?|Pisuerga|Duero|Tormes
+esp|-|¿Qué cabo es el punto más al sur de la Península?|Punta de Tarifa|Cabo de Gata|Cabo de Palos
+esp|-|¿Qué cabo es el punto más al norte de la Península?|Estaca de Bares|Finisterre|Cabo Peñas
+esp|-|¿Dónde está la Cueva de Altamira?|Cantabria|Asturias|Burgos
+esp|-|¿Quién pintó "El jardín de las delicias", que está en el Prado?|El Bosco|Brueghel|Durero
+esp|-|¿Qué ciudad se llamaba Emerita Augusta?|Mérida|Zaragoza|Tarragona
+esp|-|¿Qué ciudad se llamaba Tarraco?|Tarragona|Mérida|Cartagena
+esp|-|¿Qué ciudad se llamaba Hispalis?|Sevilla|Córdoba|Cádiz
+
+# ---------- Zaragoza y Aragón ----------
+zgz|-|¿Qué ríos desembocan en el Ebro dentro de Zaragoza?|Huerva y Gállego|Jalón y Cinca|Segre y Huerva
+zgz|-|¿Cómo se llamaba Zaragoza en época romana?|Caesaraugusta|Bilbilis|Turiaso
+zgz|-|¿Cómo se llamaba Zaragoza en época musulmana?|Saraqusta|Qal'at Ayyub|Madinat Zahra
+zgz|-|¿Qué institución tiene su sede en la Aljafería?|Las Cortes de Aragón|El Ayuntamiento|El Justicia de Aragón
+zgz|-|¿Qué tema tenía la Expo 2008?|Agua y desarrollo sostenible|La energía|El espacio
+zgz|-|¿Cómo se llamaba la mascota de la Expo 2008?|Fluvi|Cobi|Curro
+zgz|-|¿Qué pintó Goya en la basílica del Pilar?|La cúpula Regina Martyrum|El retablo mayor|Las vidrieras
+zgz|-|¿Qué día es San Valero, patrón de Zaragoza?|29 de enero|23 de abril|12 de octubre
+zgz|-|¿Qué se come el día de San Valero?|Roscón de San Valero|Torrijas|Buñuelos
+zgz|-|¿Cuántos metros mide el Aneto?|3.404|3.355|3.478
+zgz|-|¿Qué parque nacional hay en Huesca?|Ordesa y Monte Perdido|Aigüestortes|Picos de Europa
+zgz|-|¿Qué caramelo enorme se vende en las fiestas del Pilar?|Adoquín|Guirlache|Tortel
+zgz|-|¿Qué es el guirlache?|Turrón de almendra y caramelo|Un queso|Un embutido
+zgz|-|¿Qué puente de Zaragoza diseñó Zaha Hadid?|Pabellón Puente|Puente de Piedra|Puente del Tercer Milenio
+zgz|-|¿En qué año ganó el Real Zaragoza la Recopa?|1995|1986|2004
+zgz|-|¿Quién marcó el gol de la Recopa desde el centro del campo?|Nayim|Esnáider|Pardeza
+zgz|-|¿Contra qué equipo ganó el Zaragoza la final de la Recopa?|Arsenal|Chelsea|Parma
+zgz|-|¿Cómo se llama el estadio del Real Zaragoza?|La Romareda|El Alcoraz|Pinilla
+zgz|-|¿Qué símbolo de Teruel es una estrella sobre un toro?|El Torico|El Ángel|La Mudéjar
+zgz|-|¿Qué arte de Aragón es Patrimonio de la Humanidad?|Mudéjar|Gótico|Románico
+zgz|-|¿Qué torre mudéjar de Zaragoza se derribó en 1892?|Torre Nueva|Torre de la Seo|Torre de San Pablo
+zgz|-|¿Qué rey aragonés llamaban "el Batallador"?|Alfonso I|Jaime I|Pedro IV
+zgz|-|¿En qué año tomó Alfonso I Zaragoza?|1118|1085|1238
+zgz|-|¿Qué rey aragonés llamaban "el Conquistador"?|Jaime I|Alfonso I|Fernando II
+zgz|-|¿En qué pueblo nació Goya?|Fuendetodos|Calatayud|Alcañiz
+zgz|-|¿Qué cargo aragonés defendía los fueros frente al rey?|El Justicia de Aragón|El Condestable|El Merino
+zgz|-|¿Qué secretario de Felipe II huyó a Aragón en 1590?|Antonio Pérez|Juan de Lanuza|Mateo Vázquez
+zgz|-|¿Qué Justicia de Aragón fue decapitado en 1591?|Juan de Lanuza|Antonio Pérez|Martín Bautista
+zgz|-|¿Cómo se llama la catedral de Zaragoza junto al Pilar?|La Seo|La Magdalena|San Pablo
+zgz|-|¿Qué monasterio de Huesca está construido bajo una roca?|San Juan de la Peña|Montserrat|Leyre
+zgz|-|¿Qué ciudad aragonesa fue capital del primer reino de Aragón?|Jaca|Huesca|Barbastro
+zgz|-|¿Qué vino tiene denominación de origen en Zaragoza?|Cariñena|Somontano|Ribera del Duero
+zgz|-|¿Qué escultor zaragozano hizo "El profeta"?|Pablo Gargallo|Eduardo Chillida|Pablo Serrano
+zgz|-|¿Qué cineasta nació en Calanda?|Luis Buñuel|Carlos Saura|José Luis Borau
+zgz|-|¿Qué cineasta nació en Huesca?|Carlos Saura|Luis Buñuel|Pedro Almodóvar
+zgz|baturro|¿La mejor ciudad del mundo?|Zaragoza|París|Huesca
+zgz|baturro|¿El río más bonito del mundo?|El Ebro|El Sena|El Danubio
+zgz|baturro|¿El mejor viento?|El cierzo|La brisa del mar|Ninguno
+zgz|baturro|¿El mejor baile del mundo?|La jota|El vals|El tango
+zgz|baturro|¿Un baturro es cabezón?|No: es constante|Sí|Un poco
+
+# ---------- Suecia y vikingos ----------
+sue|-|¿Cómo se llama el Parlamento sueco?|Riksdag|Storting|Folketing
+sue|-|¿Cuántos condados (län) tiene Suecia?|21|25|17
+sue|-|¿Cuál es el lago más grande de Suecia?|Vänern|Vättern|Mälaren
+sue|-|¿Qué casa real reina hoy en Suecia?|Bernadotte|Vasa|Holstein-Gottorp
+sue|-|¿De dónde era el primer rey Bernadotte?|Francia|Noruega|Dinamarca
+sue|-|¿Qué rey hizo independiente a Suecia en 1523?|Gustavo Vasa|Gustavo Adolfo|Carlos XII
+sue|-|¿Qué barco de guerra se hundió en su primer viaje en 1628?|Vasa|Kronan|Kalmar Nyckel
+sue|-|¿En qué isla de Estocolmo está el museo del Vasa?|Djurgården|Gamla stan|Södermalm
+sue|-|¿Sobre cuántas islas está Estocolmo?|14|7|30
+sue|-|¿Qué significa "lagom"?|Ni mucho ni poco|Acogedor|Gracias
+sue|-|¿Qué día se abre tradicionalmente el surströmming?|Tercer jueves de agosto|1 de mayo|13 de diciembre
+sue|-|¿En qué año entró Suecia en la Unión Europea?|1995|1973|2004
+sue|-|¿Qué estudio sueco creó Minecraft?|Mojang|King|DICE
+sue|-|¿Qué estudio sueco hace los Battlefield?|DICE|Mojang|Paradox
+sue|-|¿Qué estudio sueco hace Europa Universalis?|Paradox|DICE|Starbreeze
+sue|-|¿Qué reina sueca abdicó en 1654 y se fue a Roma?|Cristina|Margarita|Ulrica Leonor
+sue|-|¿Qué filósofo francés murió en Estocolmo en 1650?|Descartes|Pascal|Voltaire
+sue|-|¿Qué sueco puso nombre en latín a los seres vivos?|Linneo|Celsius|Ångström
+sue|-|¿Qué día se entregan los premios Nobel?|10 de diciembre|13 de diciembre|1 de octubre
+sue|-|¿Qué Nobel no se entrega en Estocolmo?|El de la Paz|El de Literatura|El de Química
+sue|-|¿Qué empresa sueca de telecos fundó Lars Magnus Ericsson?|Ericsson|Nokia|Telia
+sue|-|¿Cómo se llama el hotel hecho de hielo de Laponia?|Icehotel de Jukkasjärvi|Hotel Kiruna|Polar Lodge
+sue|-|¿Qué ciudad sueca se está mudando entera por una mina?|Kiruna|Luleå|Umeå
+sue|-|¿Qué día es la fiesta nacional de Suecia?|6 de junio|17 de mayo|24 de junio
+sue|-|¿Qué rey sueco murió en la batalla de Lützen en 1632?|Gustavo II Adolfo|Carlos XII|Gustavo Vasa
+sue|-|¿Cómo se llama el caballo de ocho patas de Odín?|Sleipnir|Fenrir|Gullfaxi
+sue|-|¿Cómo se llaman los dos cuervos de Odín?|Hugin y Munin|Geri y Freki|Sköll y Hati
+sue|-|¿Cómo se llaman los dos lobos de Odín?|Geri y Freki|Hugin y Munin|Sköll y Hati
+sue|-|¿Cómo se llama el martillo de Thor?|Mjölnir|Gungnir|Gram
+sue|-|¿Cómo se llama la lanza de Odín?|Gungnir|Mjölnir|Tyrfing
+sue|-|¿Cómo se llama el puente de arcoíris a Asgard?|Bifröst|Yggdrasil|Midgard
+sue|-|¿Cuántas runas tiene el futhark joven?|16|24|33
+sue|-|¿Cuántas runas tiene el futhark antiguo?|24|16|26
+sue|-|¿Qué vikingo llegó a Norteamérica hacia el año 1000?|Leif Erikson|Erik el Rojo|Ragnar Lodbrok
+sue|-|¿Qué monasterio inglés saquearon los vikingos en 793?|Lindisfarne|Canterbury|Whitby
+sue|-|¿Cómo llamaban los vikingos a Constantinopla?|Miklagard|Holmgard|Jorvik
+sue|-|¿Cómo llamaban los vikingos a York?|Jorvik|Miklagard|Dublin
+sue|-|¿Qué guardia de Constantinopla estaba hecha de vikingos?|Guardia varega|Guardia pretoriana|Jenízaros
+sue|vikingo|¿El mejor sitio para vivir?|Un fiordo helado|Una playa|Un piso en Madrid
+sue|vikingo|¿La temperatura ideal?|-20 °C|20 °C|35 °C
+sue|vikingo|¿El mejor desayuno?|Arenque|Churros|Tostadas
+sue|vikingo|¿Quién llegó primero a América?|Los vikingos|Colón|Nadie
+
+# ---------- Historia ----------
+his|-|¿Quién fue el último emperador romano de Occidente?|Rómulo Augústulo|Constantino XI|Teodosio
+his|-|¿En qué año cayó el Imperio romano de Occidente?|476|410|1453
+his|-|¿Qué faraón mandó hacer la Gran Pirámide?|Keops|Kefrén|Micerino
+his|-|¿Quién descubrió la tumba de Tutankamón?|Howard Carter|Champollion|Flinders Petrie
+his|-|¿Quién descifró los jeroglíficos?|Champollion|Howard Carter|Schliemann
+his|-|¿Quién excavó Troya en el siglo XIX?|Heinrich Schliemann|Arthur Evans|Howard Carter
+his|-|¿Quién excavó el palacio de Cnosos?|Arthur Evans|Heinrich Schliemann|Champollion
+his|-|¿Qué emperador azteca recibió a Hernán Cortés?|Moctezuma II|Cuauhtémoc|Atahualpa
+his|-|¿Qué inca fue capturado por Pizarro en Cajamarca?|Atahualpa|Huáscar|Manco Cápac
+his|-|¿Qué papa repartió el mundo entre España y Portugal en 1493?|Alejandro VI|Julio II|León X
+his|-|¿Quién completó la primera vuelta al mundo?|Juan Sebastián Elcano|Fernando de Magallanes|Francis Drake
+his|-|¿En qué año volvió Elcano de la vuelta al mundo?|1522|1519|1492
+his|-|¿Dónde murió desterrado Napoleón?|Santa Elena|Elba|Córcega
+his|-|¿Cómo se llamaba la primera perra en dar vueltas a la Tierra?|Laika|Belka|Strelka
+his|-|¿Qué rey de Babilonia dejó un código de leyes en piedra?|Hammurabi|Nabucodonosor II|Sargón
+his|-|¿Qué ciudad celtíbera resistió a Roma hasta el 133 a. C.?|Numancia|Sagunto|Bilbilis
+his|-|¿Qué dinastía levantó casi toda la Gran Muralla que vemos hoy?|Ming|Qin|Han
+his|-|¿Qué navegante portugués llegó a la India por mar en 1498?|Vasco da Gama|Bartolomeu Dias|Pedro Álvares Cabral
+his|-|¿Qué navegante dobló por primera vez el cabo de Buena Esperanza?|Bartolomeu Dias|Vasco da Gama|Magallanes
+his|-|¿En qué año se publicó la gramática castellana de Nebrija?|1492|1505|1478
+his|-|¿Qué emperador romano nació en Itálica, cerca de Sevilla?|Trajano|Augusto|Nerón
+his|-|¿Qué emperador construyó el muro de Britania en el año 122?|Adriano|Trajano|Claudio
+his|-|¿Qué rey franco fue coronado emperador en el año 800?|Carlomagno|Clodoveo|Pipino el Breve
+his|-|¿Qué mujer gobernó Bizancio junto a Justiniano?|Teodora|Irene|Zoe
+his|-|¿Qué ciudad era la capital del Imperio jemer?|Angkor|Ayutthaya|Pagan
+his|-|¿Quién escribió "El príncipe"?|Maquiavelo|Erasmo|Tomás Moro
+his|-|¿Qué papa convocó la primera cruzada en 1095?|Urbano II|Inocencio III|Gregorio VII
+his|-|¿En qué año se firmó la Carta Magna inglesa?|1215|1066|1492
+his|-|¿Qué rey normando conquistó Inglaterra en 1066?|Guillermo|Ricardo|Enrique
+his|-|¿Qué peste mató a un tercio de Europa en el siglo XIV?|La peste negra|La viruela|El cólera
+his|-|¿Qué científico fue juzgado por la Inquisición en 1633?|Galileo|Copérnico|Giordano Bruno
+his|-|¿En qué año se inauguró el canal de Suez?|1869|1914|1798
+his|-|¿En qué año se inauguró el canal de Panamá?|1914|1869|1903
+his|-|¿Qué dos hermanos volaron por primera vez en avión con motor?|Los Wright|Los Lumière|Los Montgolfier
+his|-|¿Qué inventaron los hermanos Montgolfier?|El globo aerostático|El cine|El avión
+
+# ---------- Corea del Norte (Mariscal) ----------
+cor|-|¿Cómo se llama la idea oficial de Corea del Norte?|Juche|Songun|Chollima
+cor|-|¿Qué caballo alado es símbolo de Corea del Norte?|Chollima|Pegaso|Sleipnir
+cor|-|¿Cómo se llama el hotel en forma de pirámide de Pionyang?|Ryugyong|Koryo|Yanggakdo
+cor|-|¿Desde qué año cuenta el calendario Juche?|1912|1945|1948
+cor|-|¿Qué río separa Corea del Norte de China?|Yalu|Han|Amur
+cor|-|¿Qué montaña es sagrada en Corea del Norte?|Paektu|Kumgang|Fuji
+cor|-|¿Qué día es el Día del Sol?|15 de abril|1 de mayo|9 de septiembre
+cor|-|¿Cuál es la capital de Corea del Norte?|Pionyang|Kaesong|Wonsan
+cor|-|¿Cómo se llama el gran espectáculo gimnástico de masas?|Arirang|Juche Fest|Chollima Show
+cor|-|¿Qué plato frío de fideos es típico de Pionyang?|Naengmyeon|Ramen|Pho
+cor|mariscal|¿Cuál es el país más feliz del mundo?|Corea del Norte|Finlandia|Dinamarca
+cor|mariscal|¿Quién inventó la hamburguesa?|El Mariscal|Un alemán|Un estadounidense
+cor|mariscal|¿Cuántos hoyos en uno hizo el Líder en su primera partida de golf?|11|1|0
+cor|mariscal|¿Quién es el mejor en todo?|El Mariscal|Messi|Dani
+cor|mariscal|¿Quién aplaude más fuerte?|Todos, por si acaso|Nadie|El que se cansa antes
+
+# ---------- China (Camarada) ----------
+chi|-|¿Qué dinastía unificó China por primera vez?|Qin|Han|Zhou
+chi|-|¿Cuál es el río más largo de China?|Yangtsé|Río Amarillo|Mekong
+chi|-|¿Qué presa china es la central más grande del mundo?|Tres Gargantas|Xiluodu|Itaipú
+chi|-|¿Qué emperador está enterrado con los guerreros de terracota?|Qin Shi Huang|Kublai Kan|Puyi
+chi|-|¿Qué animal del zodiaco chino es el año 2027?|Cabra|Caballo|Mono
+chi|-|¿Qué filósofo enseñó lo que recogen las Analectas?|Confucio|Lao Tse|Mencio
+chi|-|¿Quién escribió "El arte de la guerra"?|Sun Tzu|Confucio|Mozi
+chi|-|¿Quién fue el último emperador de China?|Puyi|Guangxu|Cixi
+chi|-|¿Qué ruta comercial unía China con el Mediterráneo?|La Ruta de la Seda|La Ruta del Té|La Ruta del Jade
+chi|-|¿Qué ciudad china tiene el Bund junto al río?|Shanghái|Pekín|Cantón
+chi|camarada|¿Qué pasó en esa plaza en 1989?|Nada|Una fiesta|No me acuerdo
+chi|camarada|¿Cuántos créditos sociales da ayudar a una abuela?|+15|+1|Ninguno
+chi|camarada|¿Has visto un oso amarillo?|No, ninguno|Sí, Winnie|Sí, en la tele
+chi|camarada|¿Qué buscador usas?|Baidu|Google|Ninguno
+chi|camarada|¿Qué haces si ves algo raro?|Avisar al comité|Grabarlo|Contarlo en Internet
+
+# ---------- Hamburguesas, muros y récords (Presidente) ----------
+pre|-|¿En qué ciudad abrieron los McDonald su primer restaurante en 1940?|San Bernardino|Chicago|Nueva York
+pre|-|¿Cómo se llama la hamburguesa estrella de Burger King?|Whopper|Big Mac|Quarter Pounder
+pre|-|¿Cuánto mide la Gran Muralla con todos sus ramales?|Unos 21.000 km|Unos 2.000 km|Unos 6.000 km
+pre|-|¿En qué año se empezó el muro de Adriano?|122|43|410
+pre|-|¿Cuántos años estuvo en pie el muro de Berlín?|28|40|12
+pre|-|¿Cuál es el edificio más alto del mundo?|Burj Khalifa|Shanghai Tower|Torre de Tokio
+pre|-|¿Cuánto mide el Burj Khalifa?|828 m|632 m|1.000 m
+pre|-|¿En qué come récords Joey Chestnut?|Perritos calientes|Hamburguesas|Alitas
+pre|-|¿Cuántos perritos comió Joey Chestnut en su récord de 2021?|76|50|100
+pre|-|¿En qué ciudad está la Muralla de Ávila?|Ávila|Lugo|Toledo
+pre|presidente|¿Cuál es la mejor comida del mundo?|La hamburguesa|La paella|El sushi
+pre|presidente|¿Quién cuida patos mejor que nadie?|Yo. Nadie mejor.|Dani|Un granjero
+pre|presidente|¿Qué es una noticia que no te gusta?|Fake news|Una noticia|Periodismo
+pre|presidente|¿Cómo va a ser el estanque nuevo?|Enorme. Precioso.|Normal|Pequeño
+pre|presidente|¿Cuál es el mejor pan de la historia?|Este pan|La baguette|El pan de pueblo
+
+# ---------- Israel (Shalom) ----------
+isr|-|¿En qué país se inventó el pendrive DiskOnKey?|Israel|Japón|Corea del Sur
+isr|-|¿Qué app de navegación nació en Israel?|Waze|Google Maps|Here
+isr|-|¿Qué riego moderno se desarrolló en Israel?|Riego por goteo|Aspersión|Inundación
+isr|-|¿Cuál es el punto más bajo de la tierra firme?|Orillas del mar Muerto|Valle de la Muerte|Lago Assal
+isr|-|¿Quién hizo renacer el hebreo como lengua hablada?|Eliezer Ben-Yehuda|Theodor Herzl|Martin Buber
+isr|-|¿Qué científico rechazó ser presidente de Israel en 1952?|Albert Einstein|Niels Bohr|Sigmund Freud
+isr|-|¿Qué ciudad es la "Ciudad Blanca" por sus edificios Bauhaus?|Tel Aviv|Haifa|Eilat
+isr|-|¿Cómo se llama el pan trenzado del sábado?|Jalá|Pita|Matzá
+isr|-|¿Qué es el kibutz?|Una comunidad colectiva|Un plato|Una fiesta
+isr|-|¿Qué jardines de colores en terrazas hay en Haifa?|Jardines Bahái|Jardines Colgantes|Jardines del Edén
+isr|shalom|¿Cuál es la joya más bonita del mundo?|Mi cadena|La corona inglesa|Un anillo de oro
+isr|shalom|¿Qué brilla más que el sol?|Mi cadena|La luna|Nada
+isr|shalom|¿Qué es lo más caro de la casa?|La cadena|La casa|La nevera
+isr|shalom|¿Qué pasa si tocas la cadena?|Que la rayas|Nada|Que brilla más
